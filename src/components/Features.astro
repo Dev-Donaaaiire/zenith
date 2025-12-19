@@ -1,0 +1,76 @@
+---
+const features = [
+    {
+        title: "Etiquetado Automático con IA",
+        description:
+            "Nuestros algoritmos analizan tus archivos y asignan etiquetas relevantes automáticamente, haciendo la búsqueda instantánea.",
+        icon: `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M9.53 16.122a3 3 0 0 0-5.78 1.128 2.25 2.25 0 0 1-2.4 2.245 4.5 4.5 0 0 0 8.4-2.245c0-.399-.077-.78-.22-1.128Zm0 0a15.998 15.998 0 0 0 3.388-1.62m-5.043-.025a15.994 15.994 0 0 1 1.622-3.395m3.42 3.42a15.995 15.995 0 0 0 4.764-4.648l3.876-5.814a1.151 1.151 0 0 0-1.597-1.597L14.146 6.32a15.996 15.996 0 0 0-4.649 4.763m3.42 3.42a6.776 6.776 0 0 0-3.42-3.42" /></svg>`,
+    },
+    {
+        title: "Carpetas Inteligentes",
+        description:
+            "Crea carpetas dinámicas que se llenan solas basándose en reglas que tú defines. Cero ordenamiento manual.",
+        icon: `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12.75V12A2.25 2.25 0 0 1 4.5 9.75h15A2.25 2.25 0 0 1 21.75 12v.75m-8.69-6.44-2.12-2.12a1.5 1.5 0 0 0-1.061-.44H4.5A2.25 2.25 0 0 0 2.25 6v12a2.25 2.25 0 0 0 2.25 2.25h15A2.25 2.25 0 0 0 21.75 18V9a2.25 2.25 0 0 0-2.25-2.25h-5.379a1.5 1.5 0 0 1-1.06-.44Z" /></svg>`,
+    },
+    {
+        title: "Búsqueda Visual",
+        description:
+            "Busca por color, composición o imágenes similares. Perfecto para diseñadores y artistas visuales.",
+        icon: `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" /></svg>`,
+    },
+    {
+        title: "Colaboración en Equipo",
+        description:
+            "Comparte activos con un enlace. Comenta con precisión sobre partes de una imagen o línea de tiempo de video.",
+        icon: `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 0 0 3.741-.479 3 3 0 0 0-4.682-2.72m.94 3.198.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0 1 12 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 0 1 6 18.719m12 0a5.971 5.971 0 0 0-.941-3.197m0 0A5.995 5.995 0 0 0 12 12.75a5.995 5.995 0 0 0-5.058 5.472m0 0a9.09 9.09 0 0 0-3.261-.143 3 3 0 0 1 4.542-4.103 2.992 2.992 0 0 0 3.778 0 2.992 2.992 0 0 0 .94-1.316m-6.31 5.378c.17.065.342.123.516.173m-1.83-5.365a4.478 4.478 0 0 1-1.287-1.575M6 10.5a3 3 0 1 1 6 0 3 3 0 0 1-6 0Zm9 0a3 3 0 1 1 6 0 3 3 0 0 1-6 0Z" /></svg>`,
+    },
+    {
+        title: "Control de Versiones",
+        description:
+            "Nunca pierdas un archivo. Mantén un historial de cada iteración automáticamente sin saturar tus carpetas.",
+        icon: `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0 3.181 3.183a8.25 8.25 0 0 0 13.803-3.7M4.031 9.865a8.25 8.25 0 0 1 13.803-3.7l3.181 3.182m0-4.991v4.99" /></svg>`,
+    },
+    {
+        title: "API Extensible",
+        description:
+            "Conecta Zenith con tus herramientas favoritas usando nuestra API robusta y bien documentada.",
+        icon: `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75 22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3-4.5 16.5" /></svg>`,
+    },
+];
+---
+
+<section
+    id="features"
+    class="py-24 bg-dark-900 border-t border-white/5 relative"
+>
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-5xl font-bold mb-4">
+                Todo lo que necesitas para <span class="text-primary-400"
+                    >fluir</span
+                >.
+            </h2>
+            <p class="text-gray-400 max-w-2xl mx-auto">
+                Diseñado para la velocidad y la simplicidad, para que puedas
+                concentrarte en el trabajo que importa.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {
+                features.map((feature) => (
+                    <div class="p-8 rounded-2xl bg-white/5 border border-white/5 hover:border-primary-500/50 hover:bg-white/10 transition-all group">
+                        <div
+                            class="w-12 h-12 rounded-lg bg-primary-500/20 flex items-center justify-center text-primary-400 mb-6 group-hover:scale-110 transition-transform"
+                            set:html={feature.icon}
+                        />
+                        <h3 class="text-xl font-bold mb-3">{feature.title}</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            {feature.description}
+                        </p>
+                    </div>
+                ))
+            }
+        </div>
+    </div>
+</section>

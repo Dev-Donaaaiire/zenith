@@ -1,0 +1,30 @@
+---
+import "../styles/global.css";
+
+interface Props {
+	title: string;
+	description?: string;
+}
+
+const {
+	title,
+	description = "Zenith - Organización de Espacios de Trabajo para Creativos",
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="description" content={description} />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+		<title>{title}</title>
+	</head>
+	<body
+		class="bg-dark-900 text-slate-100 min-h-screen overflow-x-hidden selection:bg-primary-500 selection:text-white"
+	>
+		<slot />
+	</body>
+</html>

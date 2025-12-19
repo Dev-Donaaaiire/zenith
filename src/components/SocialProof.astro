@@ -1,0 +1,76 @@
+---
+const logos = ["Google", "Spotify", "Netflix", "Adobe", "Figma", "Sketch"];
+---
+
+<section id="testimonials" class="py-20 bg-dark-800 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+        <p
+            class="text-sm font-semibold text-gray-500 uppercase tracking-widest mb-8"
+        >
+            Con la confianza de equipos creativos en
+        </p>
+
+        <div
+            class="flex flex-wrap items-center justify-center gap-8 md:gap-16 opacity-50 grayscale hover:grayscale-0 transition-all duration-500"
+        >
+            {
+                logos.map((logo) => (
+                    <span class="text-xl md:text-2xl font-bold text-white">
+                        {logo}
+                    </span>
+                ))
+            }
+        </div>
+
+        <div class="mt-24 max-w-4xl mx-auto">
+            <div
+                class="relative p-10 bg-gradient-to-br from-white/5 to-transparent rounded-2xl border border-white/10 backdrop-blur-sm"
+            >
+                <svg
+                    class="absolute top-6 left-6 text-primary-500/20 w-16 h-16 transform -translate-x-1/2 -translate-y-1/2"
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                >
+                    <path
+                        d="M14.017 21L14.017 18C14.017 16.8954 13.1216 16 12.017 16H9C9.00001 15 9.00001 14 9.00001 13C9.00001 12 9.00001 11 9.00001 11H12.017C13.1216 11 14.017 10.1046 14.017 9V6C14.017 4.89543 13.1216 4 12.017 4H6.00002C4.89545 4 4.00002 4.89543 4.00002 6V13C4.00002 17.4183 7.58174 21 12.017 21H14.017ZM20.017 21L20.017 18C20.017 16.8954 19.1216 16 18.017 16H15C15 15 15 14 15 13C15 12 15 11 15 11H18.017C19.1216 11 20.017 10.1046 20.017 9V6C20.017 4.89543 19.1216 4 18.017 4H12C10.8955 4 10.0001 4.89543 10.0001 6V13C10.0001 17.4183 13.5818 21 18.017 21H20.017Z"
+                    ></path>
+                </svg>
+                <div class="relative z-10">
+                    <p
+                        class="text-2xl md:text-3xl font-medium leading-relaxed italic text-gray-200"
+                    >
+                        "Zenith ha transformado completamente cómo gestionamos
+                        nuestros recursos de diseño. Lo que solía tomar horas de
+                        etiquetado manual ahora sucede al instante. Es como
+                        tener un asistente mágico."
+                    </p>
+                    <div class="mt-8 flex items-center justify-center gap-4">
+                        <div
+                            class="w-12 h-12 bg-gray-600 rounded-full overflow-hidden"
+                        >
+                            <!-- Placeholder avatar -->
+                            <svg
+                                class="w-full h-full text-gray-400"
+                                xmlns="http://www.w3.org/2000/svg"
+                                fill="currentColor"
+                                viewBox="0 0 24 24"
+                                ><path
+                                    d="M24 20.993V24H0v-2.996A14.977 14.977 0 0112.004 15c4.904 0 9.26 2.354 11.996 5.993zM16.002 8.999a4 4 0 11-8 0 4 4 0 018 0z"
+                                ></path></svg
+                            >
+                        </div>
+                        <div class="text-left">
+                            <h4 class="font-bold text-white">
+                                Elena Rodriguez
+                            </h4>
+                            <p class="text-sm text-primary-400">
+                                Líder de Diseño en Adobe
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
